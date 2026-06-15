@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Health Dashboard</title>
+<link rel="stylesheet" href="/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header>
+  <div class="title">
+    <h1>Health Dashboard</h1>
+    <p class="sub">Google Health API &middot; v4</p>
+  </div>
+  <div class="controls">
+    <label>From <input type="date" id="from"></label>
+    <label>To <input type="date" id="to"></label>
+    <button id="refresh">Refresh</button>
+  </div>
+</header>
+
+<p id="blurb" class="blurb"></p>
+<section id="summary" class="summary"></section>
+<p id="status" class="status"></p>
+<main id="grid" class="grid"></main>
+
+<script src="/app.js"></script>
+</body>
+</html>
